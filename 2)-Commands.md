@@ -16,6 +16,9 @@ If you enter "enable hat", the command will be triggered when "enable" and "hat"
 
 Hint: For example, "spawn" and "spawning" are not the same word. So if you say "look at my hat spawning", it won't trigger. You need to add Word variations you want as trigger, so you could set the command sentence as: "enable/spawn/spawning hat/cap"
 
+### Global/Avatar
+Global/Avatar-specific will make the command execute either always, or only when wearing the avatar you are wearing at the time of creation/editing.
+
 ### Actions
 
 When a command word/sentence is heard, the associated actions will be executed.
